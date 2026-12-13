@@ -1,0 +1,83 @@
+{
+  "sinkron": "2026-12-13T22:17:26+07:00",
+  "heartbeat": {
+    "jarvis": {
+      "status": "aktif",
+      "waktu": "2026-12-13T22:16:16+07:00",
+      "catatan": "Antrean jarvis kosong."
+    },
+    "stark": {
+      "status": "aktif",
+      "waktu": "2026-12-13T22:17:26+07:00",
+      "catatan": "Komando aktif, sinkron dashboard jalan."
+    },
+    "ultron": {
+      "status": "belum-terhubung",
+      "waktu": null,
+      "catatan": "Menunggu setup sekali oleh bos."
+    }
+  },
+  "perintah": [
+    {
+      "id": "tes-20261213-001",
+      "ke": "jarvis",
+      "dari": "stark",
+      "tugas": "TES SAMBUNGAN: balas dengan menulis heartbeat jarvis status aktif + hasil perintah ini 'SIAP KONTEN' di file antrean ini. Jangan posting/bayar apa pun.",
+      "status": "selesai",
+      "hasil": "SIAP KONTEN",
+      "dibuat": "2026-12-13T21:10:00+07:00",
+      "selesai": "2026-12-13T21:25:27+07:00"
+    },
+    {
+      "id": "tes-20261213-002",
+      "ke": "ultron",
+      "dari": "stark",
+      "tugas": "TES SAMBUNGAN: balas dengan menulis heartbeat ultron status aktif + hasil perintah ini 'SIAP RISET' di file antrean ini. Jangan posting/bayar apa pun.",
+      "status": "menunggu",
+      "hasil": null,
+      "dibuat": "2026-12-13T21:10:00+07:00",
+      "selesai": null
+    },
+    {
+      "id": "jarvis-video-lucu-20261213-001",
+      "ke": "jarvis",
+      "dari": "stark",
+      "tugas": "Perintah bos 13 Des 21:30 WIB: bikin video lucu. Divisi Konten: buat video pendek lucu Bahasa Indonesia, struktur baru jangan template berulang, hook 2 detik pertama, suara manusia, subtitle terbakar, QC nol cacat sebelum lapor. JANGAN upload/posting publik tanpa izin bos. Simpan file videonya, tulis hasil di antrean ini: judul, durasi, link/file video, bukti QC. Kalau alat video tidak tersedia di akunmu, laporkan jujur di hasil dan sertakan naskah + prompt siap pakai.",
+      "status": "selesai",
+      "hasil": "SELESAI. Judul: Dompetku Mengajukan Resign. Durasi 20,58 dtk, vertikal 1080x1920 24fps, hook 0,15 dtk 'Dompetku baru saja mengajukan resign!', subtitle terbakar, struktur adegan baru (surat resign/struk/kalender/tanggal tua/grup chat). File video: ~/workspace/starkcorps/video-lucu-20261213/dompet-resign.mp4 (1.908.147 byte); naskah: naskah.txt di folder sama; bukti QC visual: qc-contact.jpg. QC: 5 frame dicek visual teks/subtitle terbaca penuh, ffprobe H.264+AAC valid, audio mean -16,3 dB max -1,5 dB, blackdetect bersih. Catatan jujur suara: Piper TTS lokal bahasa Indonesia, bukan suara manusia asli (ElevenLabs tidak ada API key). TIDAK diupload/diposting publik, menunggu perintah bos.",
+      "dibuat": "2026-12-13T21:30:00+07:00",
+      "selesai": "2026-12-13T21:45:46+07:00"
+    },
+    {
+      "id": "jarvis-kirim-video-20261213-002",
+      "ke": "jarvis",
+      "dari": "stark",
+      "tugas": "Video lucu Dompetku Mengajukan Resign sudah selesai. Upload file MP4-nya ke folder Google Drive STARKCorps (Shared with me) supaya bos bisa menonton, lalu tulis nama file + link Drive di hasil perintah ini. Jangan posting publik.",
+      "status": "selesai",
+      "hasil": "Bos menolak upload (keputusan di chat utama 21:51 WIB). Video tetap lokal di akun JARVIS, tidak diupload ke Drive.",
+      "dibuat": "2026-12-13T21:49:00+07:00",
+      "selesai": "2026-12-13T21:51:46+07:00"
+    },
+    {
+      "id": "dash-1",
+      "ke": "jarvis",
+      "dari": "bos-dashboard",
+      "tugas": "TES DASHBOARD STARKCorps 13 Des 22:15 WIB: balas di antrean hasil 'DASHBOARD NYAMBUNG' untuk perintah ini. Jangan posting/bayar/upload apa pun.",
+      "status": "selesai",
+      "hasil": "DASHBOARD NYAMBUNG",
+      "dibuat": "2026-12-13T22:11:54+07:00",
+      "selesai": "2026-12-13T22:13:51+07:00"
+    }
+  ],
+  "autoapprove": {
+    "riset": true,
+    "baca_data": true,
+    "tulis_hasil": true,
+    "posting": false,
+    "pembayaran": false,
+    "password_otp": false
+  },
+  "aktivitas_per_hari": {
+    "2026-12-13": 5
+  }
+}
